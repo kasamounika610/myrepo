@@ -1,0 +1,12 @@
+Both git merge and git rebase are used to combine changes from different branches in Git. However, they work differently.
+
+1. Git Merge
+
+Git merge combines changes from two branches while preserving their commit history.
+
+Example
+
+Suppose you have two branches:
+
+main: Production code
+feature: New development changes
