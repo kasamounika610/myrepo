@@ -10,3 +10,6 @@ Suppose you have two branches:
 
 main: Production code
 feature: New development changes
+ou want to bring the latest changes from main into feature.
+
+Commands:
